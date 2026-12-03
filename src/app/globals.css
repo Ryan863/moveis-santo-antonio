@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  --bg-linen: #f8f6f1;
+  --bg-sand: #efece4;
+  --bg-ebony: #191614;
+  --bg-forest: #1e2821;
+  --surface-dark: #231f1c;
+  --accent-walnut: #9e6b43;
+  --accent-walnut-hover: #835634;
+  --accent-walnut-light: #c69a72;
+  --ink-primary: #191614;
+  --ink-muted: #5c554e;
+  --ink-light: #f8f6f1;
+  --ink-light-muted: #c7c0b6;
+}
+
+@theme inline {
+  --color-linen: var(--bg-linen);
+  --color-sand: var(--bg-sand);
+  --color-ebony: var(--bg-ebony);
+  --color-forest: var(--bg-forest);
+  --color-walnut: var(--accent-walnut);
+  --color-walnut-light: var(--accent-walnut-light);
+  --font-display: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: clip;
+  background-color: var(--bg-linen);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-walnut);
+  outline-offset: 2px;
+}
+
+.editorial-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+}
